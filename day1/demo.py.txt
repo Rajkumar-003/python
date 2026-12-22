@@ -1,0 +1,14 @@
+1)
+
+create a folder whith a name of python 
+create a day1 folder
+create demo.py
+add print('hello world')
+
+2)
+create a new repo -python
+copy last 4 commands 
+from python -open cmd
+git init 
+git add .
+paste last 4 commands
