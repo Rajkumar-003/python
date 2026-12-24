@@ -43,6 +43,9 @@ print(d)
 #Identifiers-->Names given to variables,functions,classes,modiles....
 #They also follow the rules of variables
 
+a,b,c="codegana",9,45
+print(a,b,c)
+
 
 
 
