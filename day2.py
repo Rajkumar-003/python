@@ -46,6 +46,9 @@ print(d)
 a,b,c="codegana",9,45
 print(a,b,c)
 
+d,c="codegana",43
+print(d,c)
+
 
 
 
